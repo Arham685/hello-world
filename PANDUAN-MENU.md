@@ -59,7 +59,7 @@ Arahan kepada Claude: baca seluruh fail ini sebelum buat apa-apa.
 
 | Menu | Nama dalam poster | Harga |
 |---|---|---|
-| Ikan Siakap | IKAN / SIAKAP / 3 RASA | RM 26.00 /seekor |
+| Ikan Siakap | IKAN / SIAKAP / 3 RASA | RM 30.00 /seekor |
 | Udang | UDANG / CELUP TEPUNG / CRISPY | RM 20.00 /5 pcs |
 | Sotong | SOTONG / GORENG / KRISPY | RM 20.00 /200gm |
 
