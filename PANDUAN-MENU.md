@@ -115,3 +115,10 @@ node -e "const {chromium}=require('playwright');(async()=>{const b=await chromiu
 - Salin satu template, tukar nama, baris kecil, harga dan unit, dan gambar.
 - Kekalkan saiz font, garis tepi, kotak nama kedai, bulatan dan lencana.
 - Hantar PNG biasa dulu. Tunggu pengguna setuju sebelum buat A2 atau PDF.
+
+## Fokus semasa (Disember 2026)
+- Pengguna mahu fokus pada **poster gabung 3 menu** sahaja (`menu-gabung-3.png`, template `menu-tools/templates/poster-gabung-3.html`).
+- Jangan ubah atau buat semula poster menu satu-satu kecuali diminta.
+- Susunan: baris oren (ikan), baris krim #FAEFD9 (udang, tulisan oren), baris oren (sotong), garis putih 7px antara baris.
+- Tiada nama kedai. Lencana: MUST TRY! (ikan), RANGUP & SEDAP (udang), SEGAR & RANGUP (sotong).
+- Harga Ikan Siakap: RM 30.00 /seekor.
